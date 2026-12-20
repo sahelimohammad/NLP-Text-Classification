@@ -1,0 +1,32 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local configuration and system files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw course datasets
+/Datasets/*.csv
+
+# Model weights, checkpoints, and generated feature cache
+/bert-base-uncased/
+*.safetensors
+*.pt
+*.pth
+/Part4/movie_bert128.npz
+BERT_results.zip
+writing.tmp
+
+# Course handout and superseded report
+/Assignment1-Classification& Word representation.pdf
+

@@ -1,0 +1,12 @@
+,Macro-F1 (%)
+LR TF-IDF,98.25
+LR Binary,97.54
+Word2Vec NYT,97.18
+LR Count,97.16
+NB TF-IDF,97.04
+GloVe,96.46
+NB Count,95.86
+AG CBOW,95.63
+AG Skip-gram,95.53
+BERT,95.28780711309851
+NB Binary,93.92
